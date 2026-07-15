@@ -1,0 +1,98 @@
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f4f4f4;
+    color:#333;
+}
+
+/* Header */
+header{
+    background-color:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Main Container */
+.container{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+/* Content Boxes */
+.box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 8px gray;
+    flex:1;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* ==========================
+   Large Screen (Desktop)
+   3 Columns
+========================== */
+@media (min-width:1025px){
+
+    .container{
+        display:flex;
+        flex-direction:row;
+    }
+
+    h1{
+        font-size:40px;
+    }
+}
+
+/* ==========================
+   Medium Screen (Tablet)
+   2 Columns
+========================== */
+@media (min-width:769px) and (max-width:1024px){
+
+    .container{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:20px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+}
+
+/* ==========================
+   Small Screen (Mobile)
+   1 Column
+========================== */
+@media (max-width:768px){
+
+    .container{
+        display:flex;
+        flex-direction:column;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    p{
+        font-size:16px;
+    }
+}
